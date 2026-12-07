@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solvy — политика конфиденциальности</title>
+<meta name="claude:search" content="Политика конфиденциальности мобильного приложения Solvy для учёта личных финансов, на русском и английском. Спокойная текстовая страница с разделами о том, какие данные хранятся, куда передаются и как их удалить. Privacy policy.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: спокойный юридический документ без мелкого шрифта
+   IDEA: аккуратная памятка из коробки приложения
+   PICTURE: знак Solvy и одна сводка «что где хранится»
+   COLOUR and TYPE: белый, чернила, один emerald; Onest
+   LAYOUT: одна колонка 720px, переключатель языка сверху */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1210);--ink:light-dark(#13201a,#e8eeeb);--mut:light-dark(#56635c,#9aa8a1);--line:light-dark(#e3e8e5,#22302a);--em:light-dark(#047857,#34d399);--soft:light-dark(#ecf6f2,#12241d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Onest,system-ui,-apple-system,sans-serif;overflow-x:clip}
+a{color:var(--em)}
+h1,h2{line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:22px;margin:40px 0 10px}
+p,li{max-width:68ch}
+ul{padding-left:1.2em}li{margin:4px 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.top{max-width:760px;margin:0 auto;padding:28px 20px 0;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:22px;color:var(--ink);text-decoration:none}
+.lang{display:flex;gap:4px;background:var(--soft);border-radius:99px;padding:4px}
+.lang a{display:inline-flex;align-items:center;min-height:36px;padding:0 16px;border-radius:99px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.lang a.on{background:var(--em);color:var(--bg)}
+main{max-width:760px;margin:0 auto;padding:12px 20px 64px}
+.doc h1{font-size:clamp(32px,5vw,44px);margin:28px 0 8px;letter-spacing:-.02em}
+.meta{color:var(--mut);margin:0 0 24px}
+.sum{background:var(--soft);border-radius:20px;padding:20px 22px;margin:8px 0 8px}
+.sum p{margin:0 0 8px;font-weight:600}
+.sum ul{margin:0}
+.doc[hidden]{display:none}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:var(--mut);font-size:14px}
+</style>
+<header class="top">
+<a class="brand" href="#ru"><svg width="40" height="40" viewBox="0 0 100 100" aria-hidden="true"><rect width="100" height="100" rx="22.5" fill="#047857"/><path d="M28 71 C33 78.5, 70 80, 71 64 C72 50, 29 52, 29 37 C29 24.5, 54 19, 70 27" fill="none" stroke="#fff" stroke-width="9.5" stroke-linecap="round"/><circle cx="70" cy="27" r="13.5" fill="#fff" fill-opacity=".28"/><circle cx="70" cy="27" r="7.5" fill="#fff"/></svg>Solvy</a>
+<nav class="lang" aria-label="Язык / Language"><a id="l-ru" href="#ru">Русский</a><a id="l-en" href="#en">English</a></nav>
+</header>
+<main>
+
+<article class="doc" id="doc-ru" lang="ru">
+<h1>Политика конфиденциальности</h1>
+<p class="meta">Приложение Solvy для Android и iOS. Действует с 7 декабря 2026 года.</p>
+
+<div class="sum">
+<p>Коротко</p>
+<ul>
+<li>Твои операции, счета, категории и бюджеты хранятся только на твоём телефоне. У нас нет сервера, куда они отправляются.</li>
+<li>Резервная копия попадает только в твоё собственное облако (Google Drive или iCloud) или в файл, который ты сохраняешь сам.</li>
+<li>Мы не продаём данные, не показываем рекламу и не передаём данные рекламным сетям.</li>
+</ul>
+</div>
+
+<h2>Кто мы</h2>
+<p>Solvy разрабатывает Pocket Lab Apps. По любым вопросам о данных пиши на <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</p>
+
+<h2>Какие данные есть в приложении и где они хранятся</h2>
+<ul>
+<li><b>Финансовые записи</b>: операции, суммы, заметки, счета, категории, бюджеты, настройки. Хранятся в памяти телефона. Мы к ним доступа не имеем.</li>
+<li><b>Код входа и биометрия</b>. Код хранится на устройстве в защищённом хранилище. Отпечаток пальца или лицо проверяет сама система телефона, приложение их не получает.</li>
+<li><b>Файлы для импорта</b> (например, из Monefy или CSV). Обрабатываются на телефоне, никуда не отправляются.</li>
+<li><b>Токен Т-Инвестиций</b>, если ты подключил брокерский счёт. Хранится на устройстве в защищённом хранилище.</li>
+</ul>
+
+<h2>Когда данные покидают телефон</h2>
+<ul>
+<li><b>Резервная копия.</b> Если ты включил её, зашифрованная копия сохраняется в твоём Google Drive (Android) или iCloud (iOS). Ключ — код восстановления, который знаешь только ты. Без него копию не прочитать ни нам, ни Google, ни Apple.</li>
+<li><b>Т-Инвестиции.</b> Если ты подключил брокерский счёт, приложение напрямую с телефона запрашивает у АО «ТБанк» данные о портфеле и операциях, только на чтение. Мы эти данные не получаем. Их обработку регулирует политика ТБанка.</li>
+<li><b>Покупки Premium.</b> Оплату проводят магазины приложений: RuStore, App Store. Данные карты мы не видим, нам приходит только подтверждение, что подписка активна.</li>
+<li><b>Анонимная статистика и отчёты о сбоях.</b> Если этот переключатель в Настройках включён, приложение отправляет в сервис AppMetrica (ООО «Яндекс») обезличенные сведения: какие экраны открывались, модель устройства, версия системы и приложения, технический идентификатор установки, отчёты о сбоях. Суммы, названия операций и другие финансовые данные туда не попадают. Выключить можно в любой момент: «Настройки → Анонимная статистика».</li>
+</ul>
+
+<h2>Кому мы передаём данные</h2>
+<p>Только сторонам из раздела выше: облачному хранилищу, которое выбрал ты (Google или Apple), брокеру (ТБанк), если ты подключил счёт, магазину приложений при покупке и сервису AppMetrica (Яндекс), если статистика включена. Мы не продаём данные и не передаём их рекламодателям.</p>
+
+<h2>Уведомления</h2>
+<p>Напоминания и предупреждения о бюджетах приложение создаёт на телефоне. Для них не нужен сервер, и твои данные никуда не отправляются.</p>
+
+<h2>Разрешения</h2>
+<ul>
+<li>Интернет: для Т-Инвестиций, резервной копии и статистики.</li>
+<li>Уведомления: для напоминаний и бюджетов.</li>
+<li>Биометрия: для входа по отпечатку или лицу.</li>
+</ul>
+
+<h2>Как удалить данные</h2>
+<ul>
+<li>Все данные на телефоне: «Настройки → Удалить все данные» или удаление приложения.</li>
+<li>Резервные копии: удали их в своём Google Drive или iCloud.</li>
+<li>Доступ к брокерскому счёту: отключи его в приложении и отзови токен в Т-Инвестициях.</li>
+<li>Статистику, уже отправленную в AppMetrica, удалим по запросу на <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
+</ul>
+
+<h2>Дети</h2>
+<p>Solvy не предназначен для детей младше 13 лет, и мы сознательно не собираем данные детей.</p>
+
+<h2>Изменения политики</h2>
+<p>Если политика изменится, мы обновим эту страницу и дату вверху. О существенных изменениях расскажем в приложении.</p>
+</article>
+
+<article class="doc" id="doc-en" lang="en" hidden>
+<h1>Privacy Policy</h1>
+<p class="meta">The Solvy app for Android and iOS. Effective December 7, 2026.</p>
+
+<div class="sum">
+<p>In short</p>
+<ul>
+<li>Your transactions, accounts, categories and budgets are stored only on your phone. We have no server they are sent to.</li>
+<li>Backups go only to your own cloud (Google Drive or iCloud) or to a file you save yourself.</li>
+<li>We don't sell data, show ads or share data with ad networks.</li>
+</ul>
+</div>
+
+<h2>Who we are</h2>
+<p>Solvy is developed by Pocket Lab Apps. For any questions about your data, write to <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</p>
+
+<h2>What data the app holds and where</h2>
+<ul>
+<li><b>Financial records</b>: transactions, amounts, notes, accounts, categories, budgets, settings. Stored on your device. We have no access to them.</li>
+<li><b>Passcode and biometrics.</b> The passcode is kept in the device's secure storage. Your fingerprint or face is checked by the phone's system; the app never receives it.</li>
+<li><b>Import files</b> (for example from Monefy or CSV). Processed on the phone and never uploaded.</li>
+<li><b>T-Invest token</b>, if you connect a brokerage account. Kept in the device's secure storage.</li>
+</ul>
+
+<h2>When data leaves your phone</h2>
+<ul>
+<li><b>Backup.</b> If you turn it on, an encrypted copy is saved to your Google Drive (Android) or iCloud (iOS). The key is your recovery code, known only to you. Without it, neither we nor Google nor Apple can read the backup.</li>
+<li><b>T-Invest.</b> If you connect a brokerage account, the app requests portfolio and transaction data from TBank JSC directly from your phone, read-only. We don't receive this data. TBank's own policy governs how it is processed.</li>
+<li><b>Premium purchases.</b> Payments are processed by the app stores (RuStore, App Store). We never see your card details; we only receive confirmation that your subscription is active.</li>
+<li><b>Anonymous statistics and crash reports.</b> If this switch in Settings is on, the app sends anonymized information to AppMetrica (Yandex LLC): which screens were opened, device model, OS and app version, a technical installation identifier, crash reports. Amounts, transaction names and other financial data are never included. You can turn it off at any time in Settings → Anonymous statistics.</li>
+</ul>
+
+<h2>Who we share data with</h2>
+<p>Only the parties listed above: the cloud storage you choose (Google or Apple), your broker (TBank) if you connect an account, the app store when you buy Premium, and AppMetrica (Yandex) if statistics are on. We don't sell data or share it with advertisers.</p>
+
+<h2>Notifications</h2>
+<p>Reminders and budget alerts are created on your phone. They need no server and send none of your data anywhere.</p>
+
+<h2>Permissions</h2>
+<ul>
+<li>Internet: for T-Invest, backups and statistics.</li>
+<li>Notifications: for reminders and budgets.</li>
+<li>Biometrics: to unlock with your fingerprint or face.</li>
+</ul>
+
+<h2>Deleting your data</h2>
+<ul>
+<li>All data on the phone: Settings → Delete all data, or uninstall the app.</li>
+<li>Backups: delete them from your Google Drive or iCloud.</li>
+<li>Brokerage access: disconnect it in the app and revoke the token in T-Invest.</li>
+<li>Statistics already sent to AppMetrica: we'll delete them on request at <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Solvy is not intended for children under 13, and we don't knowingly collect children's data.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, we'll update this page and the date at the top. We'll tell you about significant changes in the app.</p>
+</article>
+
+<footer>Solvy · <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a></footer>
+</main>
+<script>
+{
+const show=()=>{const en=location.hash==='#en';document.getElementById('doc-ru').hidden=en;document.getElementById('doc-en').hidden=!en;
+document.getElementById('l-ru').classList.toggle('on',!en);document.getElementById('l-en').classList.toggle('on',en);document.documentElement.lang=en?'en':'ru';
+document.title=en?'Solvy — Privacy Policy':'Solvy — политика конфиденциальности'};
+addEventListener('hashchange',show);show();
+}
+</script>
+</body>
+</html>
