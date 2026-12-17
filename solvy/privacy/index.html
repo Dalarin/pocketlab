@@ -49,13 +49,13 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 
 <article class="doc" id="doc-ru" lang="ru">
 <h1>Политика конфиденциальности</h1>
-<p class="meta">Приложение Solvy для Android и iOS. Действует с 7 декабря 2026 года.</p>
+<p class="meta">Приложение Solvy для Android и iOS. Действует с 17 декабря 2026 года.</p>
 
 <div class="sum">
 <p>Коротко</p>
 <ul>
 <li>Твои операции, счета, категории и бюджеты хранятся только на твоём телефоне. У нас нет сервера, куда они отправляются.</li>
-<li>Резервная копия попадает только в твоё собственное облако (Google Drive или iCloud) или в файл, который ты сохраняешь сам.</li>
+<li>Резервная копия попадает только на твой Google Диск, если ты включил бэкап, или в файл, который ты сохраняешь сам.</li>
 <li>Мы не продаём данные, не показываем рекламу и не передаём данные рекламным сетям.</li>
 </ul>
 </div>
@@ -73,21 +73,23 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 
 <h2>Когда данные покидают телефон</h2>
 <ul>
-<li><b>Резервная копия.</b> Если ты включил её, зашифрованная копия сохраняется в твоём Google Drive (Android) или iCloud (iOS). Ключ — код восстановления, который знаешь только ты. Без него копию не прочитать ни нам, ни Google, ни Apple.</li>
+<li><b>Резервная копия на Google Диск</b> (Android). Если ты её включил, приложение сохраняет копии в скрытую папку приложения на твоём Google Диске. Доступ ограничен этой папкой (<code>drive.appdata</code>): Solvy видит только свои файлы, остальной Диск ему недоступен. Храним 7 последних копий. Дополнительно мы их не шифруем: они защищены твоим аккаунтом Google. Нам копии не приходят. Токен Т-Инвестиций, код входа и биометрия в копию не попадают.</li>
+<li><b>Резервная копия в файл.</b> Ты сам выбираешь, куда сохранить или отправить файл. На файл можно поставить пароль, тогда он шифруется. Пароль мы не храним, без него файл не открыть. Файл без пароля не зашифрован.</li>
 <li><b>Т-Инвестиции.</b> Если ты подключил брокерский счёт, приложение напрямую с телефона запрашивает у АО «ТБанк» данные о портфеле и операциях, только на чтение. Мы эти данные не получаем. Их обработку регулирует политика ТБанка.</li>
-<li><b>Покупки Premium.</b> Оплату проводят магазины приложений: RuStore, App Store. Данные карты мы не видим, нам приходит только подтверждение, что подписка активна.</li>
-<li><b>Анонимная статистика и отчёты о сбоях.</b> Если этот переключатель в Настройках включён, приложение отправляет в сервис AppMetrica (ООО «Яндекс») обезличенные сведения: какие экраны открывались, модель устройства, версия системы и приложения, технический идентификатор установки, отчёты о сбоях, а раз в месяц — насколько точно сработал прогноз расходов (ошибка в процентах, без сумм). Тогда же приложение получает от сервиса Varioqub (ООО «Яндекс») настройки расчёта прогноза; для этого передаётся тот же технический идентификатор установки. Суммы, названия операций и другие финансовые данные туда не попадают. Выключить можно в любой момент: «Настройки → Анонимная статистика».</li>
+<li><b>Покупки Premium в Google Play и App Store.</b> Оплату проводят Google или Apple. Покупку и подписку приложение проверяет через сервис RevenueCat: он получает случайный идентификатор покупателя и сведения о покупке. Почту и имя приложение ему не передаёт. Данные карты мы не видим.</li>
+<li><b>Покупки Premium через ЮKassa</b> (версия из RuStore, а в версии из Google Play — при оплате из России). Платёжные данные обрабатывает ЮKassa, полный номер карты мы не получаем. На нашем сервере хранятся почта для чека и восстановления покупок (в зашифрованном виде, а для поиска покупки — её хеш с секретным ключом) и сведения о покупке: тариф, сумма, даты, статус, способ оплаты (для карты — платёжная система и последние 4 цифры), идентификаторы платежа и сохранённого способа оплаты для автопродления. IP-адрес сервер использует, чтобы ограничивать число запросов.</li>
+<li><b>Анонимная статистика и отчёты о сбоях.</b> В версии из RuStore этот переключатель включён по умолчанию, выключить его можно при первом запуске и в Настройках. В остальных версиях статистика включается только с твоего согласия. Пока она включена, приложение отправляет в сервис AppMetrica (ООО «Яндекс») обезличенные сведения: какие экраны открывались и какими функциями пользовались, скорость работы, примерное число операций, число счетов и основную валюту, отчёты о сбоях, а раз в месяц — насколько точно сработал прогноз расходов (ошибка в процентах, без сумм). Сервис также получает технические данные: идентификатор установки, модель устройства, версию системы и приложения, язык, IP-адрес. От сервиса Varioqub (ООО «Яндекс») приложение получает настройки расчёта прогноза; для этого используется тот же идентификатор установки. Суммы, названия счетов и категорий, заметки, тикеры и токены не отправляются. Выключить можно в любой момент: «Настройки → Анонимная статистика».</li>
 </ul>
 
 <h2>Кому мы передаём данные</h2>
-<p>Только сторонам из раздела выше: облачному хранилищу, которое выбрал ты (Google или Apple), брокеру (ТБанк), если ты подключил счёт, магазину приложений при покупке и сервисам AppMetrica и Varioqub (Яндекс), если статистика включена. Мы не продаём данные и не передаём их рекламодателям.</p>
+<p>Только тем, кто нужен для перечисленного выше: Google, если ты включил бэкап на Диск; брокеру (ТБанк), если ты подключил счёт; Google, Apple и RevenueCat для покупок в сторах; ЮKassa для оплаты через неё, а также Яндексу, в облаке которого работает наш сервер покупок и через почту которого он отправляет письма; сервисам AppMetrica и Varioqub (Яндекс), если статистика включена. Мы не продаём данные и не передаём их рекламодателям.</p>
 
 <h2>Уведомления</h2>
 <p>Напоминания и предупреждения о бюджетах приложение создаёт на телефоне. Для них не нужен сервер, и твои данные никуда не отправляются.</p>
 
 <h2>Разрешения</h2>
 <ul>
-<li>Интернет: для Т-Инвестиций, резервной копии и статистики.</li>
+<li>Интернет: для Т-Инвестиций, резервной копии на Google Диск, покупок Premium, статистики, курсов валют и сезонного оформления.</li>
 <li>Уведомления: для напоминаний и бюджетов.</li>
 <li>Биометрия: для входа по отпечатку или лицу.</li>
 </ul>
@@ -95,7 +97,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 <h2>Как удалить данные</h2>
 <ul>
 <li>Все данные на телефоне: «Настройки → Удалить все данные» или удаление приложения.</li>
-<li>Резервные копии: удали их в своём Google Drive или iCloud.</li>
+<li>Резервные копии: копии на Google Диске удаляются в настройках Диска («Управление приложениями → Solvy → Удалить скрытые данные приложения»), файлы — там, куда ты их сохранил. «Удалить все данные» копии на Диске не удаляет.</li>
+<li>Покупки через ЮKassa: «Удалить все данные» отвязывает телефон от покупки. Записи о проведённых платежах и зашифрованная почта остаются на сервере, чтобы покупку можно было восстановить и для учёта дохода. Подписку это не отменяет, её нужно отменить отдельно. По вопросам об этих данных пиши на <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
 <li>Доступ к брокерскому счёту: отключи его в приложении и отзови токен в Т-Инвестициях.</li>
 <li>Статистику, уже отправленную в AppMetrica, удалим по запросу на <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
 </ul>
@@ -109,13 +112,13 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 
 <article class="doc" id="doc-en" lang="en" hidden>
 <h1>Privacy Policy</h1>
-<p class="meta">The Solvy app for Android and iOS. Effective December 7, 2026.</p>
+<p class="meta">The Solvy app for Android and iOS. Effective December 17, 2026.</p>
 
 <div class="sum">
 <p>In short</p>
 <ul>
 <li>Your transactions, accounts, categories and budgets are stored only on your phone. We have no server they are sent to.</li>
-<li>Backups go only to your own cloud (Google Drive or iCloud) or to a file you save yourself.</li>
+<li>Backups go only to your own Google Drive, if you turn backup on, or to a file you save yourself.</li>
 <li>We don't sell data, show ads or share data with ad networks.</li>
 </ul>
 </div>
@@ -133,21 +136,23 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 
 <h2>When data leaves your phone</h2>
 <ul>
-<li><b>Backup.</b> If you turn it on, an encrypted copy is saved to your Google Drive (Android) or iCloud (iOS). The key is your recovery code, known only to you. Without it, neither we nor Google nor Apple can read the backup.</li>
+<li><b>Backup to Google Drive</b> (Android). If you turn it on, the app saves copies to a hidden app folder in your Google Drive. Access is limited to that folder (<code>drive.appdata</code>): Solvy can see only its own files and nothing else in your Drive. We keep the 7 most recent copies. We don't add our own encryption to them: they are protected by your Google account. The copies are not sent to us. Your T-Invest token, passcode and biometrics are not included.</li>
+<li><b>Backup to a file.</b> You choose where to save or send the file. You can set a password on it, and the file is then encrypted. We don't store the password, and the file can't be opened without it. A file without a password is not encrypted.</li>
 <li><b>T-Invest.</b> If you connect a brokerage account, the app requests portfolio and transaction data from TBank JSC directly from your phone, read-only. We don't receive this data. TBank's own policy governs how it is processed.</li>
-<li><b>Premium purchases.</b> Payments are processed by the app stores (RuStore, App Store). We never see your card details; we only receive confirmation that your subscription is active.</li>
-<li><b>Anonymous statistics and crash reports.</b> If this switch in Settings is on, the app sends anonymized information to AppMetrica (Yandex LLC): which screens were opened, device model, OS and app version, a technical installation identifier, crash reports, and once a month how accurate the spending forecast was (error in percent, no amounts). The app also receives spending forecast settings from Varioqub (Yandex LLC); this uses the same technical installation identifier. Amounts, transaction names and other financial data are never included. You can turn it off at any time in Settings → Anonymous statistics.</li>
+<li><b>Premium purchases on Google Play and the App Store.</b> Payments are processed by Google or Apple. The app checks purchases and subscriptions through RevenueCat, which receives a random customer identifier and purchase information. The app doesn't send it your email or name. We never see your card details.</li>
+<li><b>Premium purchases through YooKassa</b> (the RuStore version, and the Google Play version when paying from Russia). Payment details are processed by YooKassa; we never receive your full card number. Our server stores the email for your receipt and for restoring purchases (encrypted, plus a keyed hash of it to find the purchase) and purchase information: plan, amount, dates, status, payment method (for a card, the payment system and last 4 digits), and the identifiers of the payment and of the saved payment method used for auto-renewal. The server uses your IP address to limit the number of requests.</li>
+<li><b>Anonymous statistics and crash reports.</b> In the RuStore version this switch is on by default, and you can turn it off on first launch and in Settings. In all other versions statistics are on only with your consent. While they are on, the app sends anonymized information to AppMetrica (Yandex LLC): which screens were opened and which features were used, performance, the approximate number of transactions, the number of accounts and your base currency, crash reports, and once a month how accurate the spending forecast was (error in percent, no amounts). The service also receives technical data: installation identifier, device model, OS and app version, language, IP address. The app receives spending forecast settings from Varioqub (Yandex LLC); this uses the same installation identifier. Amounts, account and category names, notes, tickers and tokens are never sent. You can turn it off at any time in Settings → Anonymous statistics.</li>
 </ul>
 
 <h2>Who we share data with</h2>
-<p>Only the parties listed above: the cloud storage you choose (Google or Apple), your broker (TBank) if you connect an account, the app store when you buy Premium, and AppMetrica and Varioqub (Yandex) if statistics are on. We don't sell data or share it with advertisers.</p>
+<p>Only those needed for the above: Google if you turn on backup to Drive; your broker (TBank) if you connect an account; Google, Apple and RevenueCat for store purchases; YooKassa for payments made through it, and Yandex, whose cloud runs our purchase server and whose mail service sends its emails; AppMetrica and Varioqub (Yandex) if statistics are on. We don't sell data or share it with advertisers.</p>
 
 <h2>Notifications</h2>
 <p>Reminders and budget alerts are created on your phone. They need no server and send none of your data anywhere.</p>
 
 <h2>Permissions</h2>
 <ul>
-<li>Internet: for T-Invest, backups and statistics.</li>
+<li>Internet: for T-Invest, Google Drive backups, Premium purchases, statistics, exchange rates and seasonal themes.</li>
 <li>Notifications: for reminders and budgets.</li>
 <li>Biometrics: to unlock with your fingerprint or face.</li>
 </ul>
@@ -155,7 +160,8 @@ footer{border-top:1px solid var(--line);margin-top:48px;padding-top:20px;color:v
 <h2>Deleting your data</h2>
 <ul>
 <li>All data on the phone: Settings → Delete all data, or uninstall the app.</li>
-<li>Backups: delete them from your Google Drive or iCloud.</li>
+<li>Backups: delete Google Drive copies in Drive settings (Manage apps → Solvy → Delete hidden app data), and files wherever you saved them. Delete all data does not remove the copies in Drive.</li>
+<li>Purchases through YooKassa: Delete all data unlinks your phone from the purchase. Records of completed payments and the encrypted email stay on the server, so the purchase can be restored and for income accounting. It doesn't cancel your subscription; cancel that separately. For questions about this data, write to <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
 <li>Brokerage access: disconnect it in the app and revoke the token in T-Invest.</li>
 <li>Statistics already sent to AppMetrica: we'll delete them on request at <a href="mailto:pocketlabhq@gmail.com">pocketlabhq@gmail.com</a>.</li>
 </ul>
